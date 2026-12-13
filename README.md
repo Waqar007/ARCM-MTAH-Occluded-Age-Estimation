@@ -1,7 +1,7 @@
 # Overcoming Occlusions in the Wild: A Multi-Task Age Head Approach to Age Estimation
 
 This repository provides access to the official code of the paper "Overcoming Occlusions in the Wild: A Multi-Task Age Head Approach to Age Estimation", Pattern Recognition 2026
-([paper](https://doi.org/10.1016/j.patcog.2025.112917).
+([paper](https://doi.org/10.1016/j.patcog.2025.112917)).
 
 ![Architecture Pipeline](Pipeline_PR.png)
 
